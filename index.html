@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bajarse — Internship Policy</title>
+  <meta name="description" content="Internship Privacy & Terms Policy for Bajarse." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --panel: #0b1022;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --primary: #22c55e;
+      --primary-ink: #052e16;
+      --card: #1f2937;
+      --border: #273244;
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans";
+      background: linear-gradient(180deg, var(--bg), var(--panel));
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container { width: min(1100px, 92%); margin: 0 auto; }
+
+    /* Header / nav */
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 0; position: sticky; top: 0;
+      background: rgba(15,23,42,0.7); backdrop-filter: blur(8px);
+    }
+    .brand { color: var(--text); text-decoration: none; font-weight: 700; letter-spacing: 0.3px; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 18px; }
+    nav a:hover { color: var(--text); }
+
+    /* Hero */
+    .hero { padding: 80px 0 40px; text-align: center; }
+    .hero h1 { font-size: clamp(2rem, 4vw + 1rem, 3rem); margin: 0 0 10px; }
+    .hero p { color: var(--muted); margin: 0 0 24px; }
+    .btn {
+      display: inline-block; padding: 12px 18px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), #16a34a);
+      color: var(--primary-ink); text-decoration: none; font-weight: 700;
+      box-shadow: 0 10px 20px rgba(34,197,94,0.25);
+    }
+    .btn:hover { transform: translateY(-1px); }
+
+    /* Feature grid */
+    .grid { display: grid; gap: 16px; padding: 30px 0 10px; grid-template-columns: repeat(3, 1fr); }
+    @media (max-width: 900px) { .grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }
+
+    .card {
+      background: linear-gradient(180deg, var(--card), #182133);
+      border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px;
+    }
+    .card h2 { margin: 0 0 8px; }
+    .card p { margin: 0; color: var(--muted); }
+
+    /* About */
+    .about { padding: 40px 0 70px; }
+
+    /* Footer */
+    .footer { padding: 24px 0 40px; border-top: 1px solid var(--border); color: var(--muted); text-align: center; }
+    .footer a { color: var(--text); }
+
+    /* Policy styles (enhanced) */
+    .policy {
+      max-width: 860px;
+      margin: 0 auto;
+      color: var(--text, #e5e7eb);
+      background: linear-gradient(180deg, rgba(31,41,55,0.45), rgba(24,33,51,0.35));
+      border: 1px solid rgba(39,50,68,0.7);
+      border-radius: 14px;
+      padding: 28px clamp(16px, 4vw, 34px) 40px;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.25);
+    }
+    .policy h2 {
+      font-size: clamp(1.6rem, 1.2rem + 1.5vw, 2.2rem);
+      line-height: 1.2;
+      margin: 0 0 8px;
+    }
+    .policy > p:first-of-type {
+      color: var(--muted, #9ca3af);
+      margin: 0 0 26px;
+    }
+    .policy h3 {
+      font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.3rem);
+      margin: 30px 0 12px;
+      padding-top: 70px;
+      scroll-margin-top: 90px;
+      position: relative;
+    }
+    .policy h3::after {
+      content: "";
+      display: block;
+      height: 1px;
+      background: linear-gradient(90deg, rgba(148,163,184,0.35), rgba(148,163,184,0));
+      margin-top: 10px;
+    }
+    .policy p { margin: 8px 0 14px; }
+    .policy em { color: var(--muted, #9ca3af); }
+    .policy ol { margin: 0 0 18px 20px; padding: 0; }
+    .policy li { margin: 8px 0; padding-left: 4px; }
+    .policy li::marker { color: var(--muted, #9ca3af); }
+    .policy a {
+      color: #93c5fd;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .policy code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      font-size: 0.95em;
+      background: rgba(148,163,184,0.15);
+      border: 1px solid rgba(148,163,184,0.25);
+      padding: 0 4px;
+      border-radius: 6px;
+    }
+
+    /* TOC */
+    .toc { width: min(1100px, 92%); margin: 18px auto 0; }
+    .toc-card {
+      position: sticky; top: 12px;
+      border: 1px solid rgba(39,50,68,0.6);
+      background: linear-gradient(180deg, rgba(17,24,39,0.65), rgba(11,16,34,0.6));
+      border-radius: 12px; padding: 12px 14px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+    }
+    .toc-title { margin: 0 0 8px; color: var(--muted, #9ca3af); font-weight: 600; letter-spacing: 0.2px; }
+    .toc nav { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 6px 12px; }
+    .toc a {
+      color: #cbd5e1; text-decoration: none; padding: 6px 8px; border-radius: 8px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+    .toc a:hover { background: rgba(148,163,184,0.15); color: #ffffff; }
+
+    /* Anchor hover affordance */
+    .policy h3:hover::before {
+      content: "#";
+      position: absolute;
+      left: -20px;
+      color: var(--muted, #9ca3af);
+    }
+
+    /* Small screens */
+    @media (max-width: 640px) {
+      .policy { padding: 18px 14px 28px; border-radius: 10px; }
+      .toc nav { grid-template-columns: 1fr; }
+    }
+
+    /* Print-friendly */
+    @media print {
+      :root { color-scheme: light; }
+      body { background: #ffffff !important; color: #111827 !important; }
+      .policy {
+        box-shadow: none; border: none; background: #ffffff; color: #111827; padding: 0;
+      }
+      .policy h2, .policy h3 { color: #111827; }
+      .toc { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="container nav">
+    <a class="brand" href="#">Bajarse</a>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Internship Policy</h1>
+      <p>Read Bajarse’s Internship Privacy & Terms Policy below.</p>
+      <a class="btn" href="#policy">Read the Policy</a>
+    </section>
+
+    <!-- Optional TOC -->
+    <aside class="toc container">
+      <div class="toc-card">
+        <p class="toc-title">On this page</p>
+        <nav>
+          <a href="#policy">Policy</a>
+          <a href="#policy-1-introduction">1. Introduction</a>
+          <a href="#policy-2-nature-of-internship">2. Nature of Internship</a>
+          <a href="#policy-3-confidentiality-data-protection">3. Confidentiality & Data Protection</a>
+          <a href="#policy-4-ipr">4. Intellectual Property Rights</a>
+          <a href="#policy-5-non-liability">5. Non-Liability & Waiver</a>
+          <a href="#policy-6-data-privacy">6. Data Privacy & IT</a>
+          <a href="#policy-7-nda-non-compete">7. Non-Disclosure & Non-Compete</a>
+          <a href="#policy-8-modification">8. Modification of Terms</a>
+          <a href="#policy-9-law">9. Law & Jurisdiction</a>
+          <a href="#policy-10-acceptance">10. Electronic Acceptance</a>
+          <a href="#policy-declaration">Declaration</a>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- Policy -->
+    <section id="policy" class="container policy">
+      <h2>Intern Internship Privacy & Terms Policy (India)</h2>
+      <p><strong>Effective Date:</strong> 10/11/2025</p>
+
+      <h3 id="policy-1-introduction">1. Introduction</h3>
+      <p>This Internship Privacy & Terms Policy (“Policy”) governs the terms of engagement between Bajarse (“the Company”) and the individual (“the Intern”). By accepting the internship offer (paid or unpaid), the Intern acknowledges and agrees to be bound by this Policy, in accordance with the Indian Contract Act, 1872, particularly Section 10 (lawful contracts) and Section 73 (liability for breach). [attached_file:39]</p>
+
+      <h3 id="policy-2-nature-of-internship">2. Nature of Internship</h3>
+      <ol>
+        <li>The internship is voluntary, non-remunerative, and conducted solely for educational and experiential purposes. [attached_file:39]</li>
+        <li>It does not constitute an employer–employee relationship under the Industrial Disputes Act, 1947, or the Payment of Wages Act, 1936. [attached_file:39]</li>
+        <li>The Intern shall not be entitled to any salary, stipend, employment benefits, or future job assurance. [attached_file:39]</li>
+        <li>Either party may terminate the internship at any time without cause or notice. [attached_file:39]</li>
+      </ol>
+      <p><em>Legal Reference:</em> Indian Contract Act, 1872 – Sections 10 & 73; Industrial Disputes Act, 1947 – Section 2(s); Payment of Wages Act, 1936. [attached_file:39]</p>
+
+      <h3 id="policy-3-confidentiality-data-protection">3. Confidentiality & Data Protection</h3>
+      <ol>
+        <li>During the internship, the Intern may access confidential data, trade secrets, or proprietary information belonging to the Company. [attached_file:39]</li>
+        <li>The Intern agrees not to disclose, reproduce, share, or use any such information without written permission. [attached_file:39]</li>
+        <li>Upon completion or termination of the internship, all materials, documents, and data shall be returned or deleted as directed. [attached_file:39]</li>
+      </ol>
+      <p><em>Legal Reference:</em> Information Technology Act, 2000 – Sections 43, 65, 66, 72; Indian Penal Code, 1860 – Section 405; Copyright Act, 1957 – Section 63. [attached_file:39]</p>
+
+      <h3 id="policy-4-ipr">4. Intellectual Property Rights (IPR)</h3>
+      <ol>
+        <li>All creative, technical, or intellectual outputs (“Works”) developed by the Intern during the internship shall be considered “works made for hire” and the exclusive property of the Company. [attached_file:39]</li>
+        <li>The Intern hereby assigns all intellectual property rights, including but not limited to copyrights, patents, trademarks, designs, and trade secrets, to the Company without further consideration. [attached_file:39]</li>
+        <li>The Company reserves full rights to modify, reproduce, license, or commercialize the Works. [attached_file:39]</li>
+      </ol>
+      <p><em>Legal Reference:</em> Copyright Act, 1957 – Section 17(c); Patents Act, 1970 – Section 2(1)(p), 6; Designs Act, 2000 – Section 30; Trade Marks Act, 1999 – Section 37. [attached_file:39]</p>
+
+      <h3 id="policy-5-non-liability">5. Non-Liability and Waiver of Claims</h3>
+      <ol>
+        <li>The Intern voluntarily undertakes the internship and waives any present or future claims against the Company, its directors, or employees. [attached_file:39]</li>
+        <li>The Company shall not be held liable for any injury, loss, damage, or claim arising directly or indirectly from the internship. [attached_file:39]</li>
+        <li>This waiver is enforceable under Section 23 and 73 of the Indian Contract Act, 1872 as a lawful contract entered into with free consent. [attached_file:39]</li>
+      </ol>
+      <p><em>Legal Reference:</em> Indian Contract Act, 1872 – Sections 10, 23 & 73; Industrial Employment (Standing Orders) Act, 1946 – Exclusion of non-employees. [attached_file:39]</p>
+
+      <h3 id="policy-6-data-privacy">6. Data Privacy & IT Compliance</h3>
+      <ol>
+        <li>The Company may collect, store, and process the Intern’s personal information for administrative, legal, and security purposes. [attached_file:39]</li>
+        <li>The Intern consents to such collection and processing under Section 43A and Section 72A of the Information Technology Act, 2000 and Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011. [attached_file:39]</li>
+        <li>The Company will take reasonable measures to secure such data, but shall not be liable for unauthorized access beyond its control. [attached_file:39]</li>
+      </ol>
+      <p><em>Legal Reference:</em> Information Technology Act, 2000 – Sections 43A & 72A; IT Rules, 2011. [attached_file:39]</p>
+
+      <h3 id="policy-7-nda-non-compete">7. Non-Disclosure and Non-Compete</h3>
+      <ol>
+        <li>The Intern shall not, during or after the internship, directly or indirectly disclose confidential business information or engage in competing activities. [attached_file:39]</li>
+        <li>The Intern shall not solicit the Company’s clients, employees, or partners for 12 months post-internship. [attached_file:39]</li>
+      </ol>
+      <p><em>Legal Reference:</em> Indian Contract Act, 1872 – Section 27; Niranjan Shankar Golikari v. Century Spinning & Mfg. Co. Ltd. AIR 1967 SC 1098. [attached_file:39]</p>
+
+      <h3 id="policy-8-modification">8. Modification of Terms</h3>
+      <p>The Company reserves the right to modify, amend, or update this Policy at any time without prior notice. Continued participation constitutes deemed acceptance. [attached_file:39]</p>
+      <p><em>Legal Reference:</em> Information Technology Act, 2000 – Section 10A. [attached_file:39]</p>
+
+      <h3 id="policy-9-law">9. Governing Law & Jurisdiction</h3>
+      <p>This Policy shall be governed by and construed under the laws of India. All disputes shall be subject to the exclusive jurisdiction of the courts of [City, State], India. [attached_file:39]</p>
+      <p><em>Legal Reference:</em> Indian Contract Act, 1872; Code of Civil Procedure, 1908 – Section 20. [attached_file:39]</p>
+
+      <h3 id="policy-10-acceptance">10. Electronic Acceptance</h3>
+      <p>By clicking “I Agree,” submitting acceptance electronically, or commencing internship work, the Intern agrees to this Policy in accordance with Section 10A of the Information Technology Act, 2000. [attached_file:39]</p>
+
+      <h3 id="policy-declaration">Declaration by Intern</h3>
+      <p>I, [Intern Name], acknowledge that I have read, understood, and agree to the above terms. By accepting the offer for internship, I waive any right to make any claim, legal or otherwise, against Bajarse, and I assign full intellectual property ownership of all work done during my internship to the Company. [attached_file:39]</p>
+      <p>Signature / Electronic Consent: ___________________ • Date: ___________________ [attached_file:39]</p>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About</h2>
+      <p>This minimal HTML5 boilerplate is perfect for quick landing pages, portfolios, or documentation.</p>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p>© <span id="year"></span> Bajarse. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
